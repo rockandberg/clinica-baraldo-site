@@ -1,0 +1,23 @@
+{
+  "name": "Clínica Baraldo",
+  "url": "https://www.clinicabaraldo.com.br",
+  "tagline": "Tradição que evolui.",
+  "years": "42",
+  "phoneDisplay": "(17) 3233-8133",
+  "phoneHref": "tel:+551732338133",
+  "whatsappDisplay": "(17) 3233-8133",
+  "whatsappHref": "https://wa.me/551732338133?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20na%20Cl%C3%ADnica%20Baraldo.",
+  "email": "contato@clinicabaraldo.com.br",
+  "street": "Rua Jair Martins Mil Homens, 97",
+  "district": "Nova Redentora",
+  "city": "São José do Rio Preto",
+  "state": "SP",
+  "postalCode": "",
+  "mapsQuery": "Rua Jair Martins Mil Homens, 97 - Nova Redentora, São José do Rio Preto - SP",
+  "hoursWeek": "Segunda a sexta · 8h às 18h",
+  "hoursSat": "Sábado · 8h às 12h",
+  "ga4": "",
+  "wazeHref": "https://waze.com/ul?q=Rua%20Jair%20Martins%20Mil%20Homens%2C%2097%20-%20Nova%20Redentora%2C%20S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%20-%20SP&navigate=yes",
+  "mapsHref": "https://www.google.com/maps/search/?api=1&query=Rua%20Jair%20Martins%20Mil%20Homens%2C%2097%20-%20Nova%20Redentora%2C%20S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%20-%20SP",
+  "mapsEmbed": "https://www.google.com/maps?q=Rua%20Jair%20Martins%20Mil%20Homens%2C%2097%20-%20Nova%20Redentora%2C%20S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%20-%20SP&output=embed"
+}

@@ -1,0 +1,24 @@
+<section class="visit" aria-labelledby="visit-title">
+  <div class="visit__inner on-choco">
+    <div class="visit__body">
+      <div class="sec-head">
+        <span class="eyebrow" data-reveal="left">Como chegar</span>
+        <h2 class="h2" id="visit-title" data-split>Estamos na Nova Redentora, <em>em São José do Rio Preto.</em></h2>
+      </div>
+      <dl class="visit__rows" data-reveal>
+        <div class="visit__row"><dt class="label">Endereço</dt><dd class="val">{{site.street}}<small>{{site.district}} · {{site.city}} · {{site.state}}</small></dd></div>
+        <div class="visit__row"><dt class="label">Horários</dt><dd class="val">Segunda a sexta, 8h às 18h<small>Sábado, 8h às 12h</small></dd></div>
+        <div class="visit__row"><dt class="label">Telefone</dt><dd class="val"><a href="{{site.phoneHref}}">{{site.phoneDisplay}}</a></dd></div>
+        <div class="visit__row"><dt class="label">WhatsApp</dt><dd class="val"><a href="{{site.whatsappHref}}" target="_blank" rel="noopener">{{site.whatsappDisplay}}</a><small>Agendamentos e informações</small></dd></div>
+      </dl>
+      <div class="btn-row" data-reveal>
+        <a class="btn btn--whatsapp" href="{{site.whatsappHref}}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Agendar pelo WhatsApp</a>
+        <a class="btn btn--ghost-light" href="{{site.wazeHref}}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-waze"/></svg>Abrir no Waze</a>
+        <a class="btn btn--ghost-light" href="{{site.mapsHref}}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-map"/></svg>Google Maps</a>
+      </div>
+    </div>
+    <div class="visit__map" data-map="{{site.mapsEmbed}}">
+      <p class="visit__map-ph small">Carregando o mapa…<br><a href="{{site.mapsHref}}" target="_blank" rel="noopener">Abrir no Google Maps</a></p>
+    </div>
+  </div>
+</section>

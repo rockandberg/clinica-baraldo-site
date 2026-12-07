@@ -1,0 +1,67 @@
+<!--meta {
+  "path": "/contato/",
+  "nav": "contato",
+  "title": "Contato e como chegar · Clínica Baraldo — Nova Redentora, Rio Preto",
+  "description": "Fale com a Clínica Baraldo pelo WhatsApp ou telefone (17) 3233-8133. Rua Jair Martins Mil Homens, 97 — Nova Redentora, São José do Rio Preto."
+} -->
+
+<section class="phero" aria-labelledby="page-title">
+  <div class="wrap">
+    <nav aria-label="Trilha de navegação"><ol class="crumbs"><li><a href="/">Início</a></li><li aria-current="page">Contato</li></ol></nav>
+    <div class="phero__grid">
+      <div>
+        <span class="eyebrow" data-reveal="left">Fale com a gente</span>
+        <h1 class="display-1" id="page-title" data-split>Estamos prontos <em>para cuidar de você.</em></h1>
+      </div>
+      <div class="phero__aside" data-reveal style="--d:.3s">
+        <p class="lead">Agende sua consulta pelo WhatsApp ou por telefone, de forma simples e rápida.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="pmedia">
+  <div class="fig" data-mask><x-picture desktop="fachada-hero" mobile="fachada-esquina" alt="Fachada da Clínica Baraldo na Rua Jair Martins Mil Homens, 97 — Nova Redentora, São José do Rio Preto" eager></x-picture></div>
+</div>
+
+<section class="section section--paper" aria-labelledby="canais-title" style="margin-top:clamp(40px,5vw,80px);border-radius:var(--r-section) var(--r-section) 0 0">
+  <div class="wrap">
+    <h2 class="visually-hidden" id="canais-title">Canais de atendimento</h2>
+    <div class="channels">
+      <a class="channel channel--wa" href="{{site.whatsappHref}}" target="_blank" rel="noopener" data-reveal>
+        <svg class="channel__icon" aria-hidden="true"><use href="#i-wa"/></svg>
+        <span class="label">WhatsApp</span>
+        <span class="channel__v">{{site.whatsappDisplay}}</span>
+        <span class="channel__h">Agendamentos e informações</span>
+      </a>
+      <a class="channel" href="{{site.phoneHref}}" data-reveal style="--d:.08s">
+        <svg class="channel__icon" aria-hidden="true"><use href="#i-phone"/></svg>
+        <span class="label">Telefone</span>
+        <span class="channel__v">{{site.phoneDisplay}}</span>
+        <span class="channel__h">{{site.hoursWeek}} · {{site.hoursSat}}</span>
+      </a>
+      <a class="channel" href="mailto:{{site.email}}" data-reveal style="--d:.16s">
+        <svg class="channel__icon" aria-hidden="true"><use href="#i-mail"/></svg>
+        <span class="label">E-mail</span>
+        <span class="channel__v channel__v--sm">{{site.email}}</span>
+      </a>
+    </div>
+
+    <div class="split" style="margin-top:clamp(80px,9vw,150px)">
+      <div class="split__sticky">
+        <span class="eyebrow" data-reveal="left">Mensagem</span>
+        <h2 class="h2" data-split style="margin-top:24px">Prefere escrever? <em>Monte sua mensagem.</em></h2>
+        <p class="lead" data-reveal style="margin-top:24px">Ao enviar, o WhatsApp abre com a sua mensagem pronta. Nenhum dado fica armazenado no site.</p>
+      </div>
+      <form class="form" data-wa-form="551732338133" data-reveal>
+        <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+        <div class="field"><label for="f-tel">Telefone para retorno</label><input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        <div class="field"><label for="f-msg">Como podemos ajudar?</label><textarea id="f-msg" name="mensagem" required placeholder="Ex.: gostaria de agendar uma consulta"></textarea></div>
+        <p class="form__hint">Não inclua informações sensíveis de saúde na mensagem. Em caso de urgência, procure um pronto-atendimento.</p>
+        <div><button class="btn btn--whatsapp" type="submit"><svg class="icon"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<x-include name="visita"></x-include>

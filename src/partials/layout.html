@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="{{robots}}">
+<link rel="canonical" href="{{canonical}}">
+<meta name="theme-color" content="#f5f1ea">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Clínica Baraldo">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{site.url}}/assets/img/og-clinica-baraldo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/css/tokens.css">
+<link rel="stylesheet" href="/assets/css/main.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Clínica Baraldo","slogan":"Tradição que evolui.","url":"{{site.url}}","image":"{{site.url}}/assets/img/og-clinica-baraldo.jpg","telephone":"+55-17-3233-8133","email":"{{site.email}}","medicalSpecialty":"Otolaryngologic","address":{"@type":"PostalAddress","streetAddress":"{{site.street}}","addressLocality":"{{site.city}}","addressRegion":"{{site.state}}","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"12:00"}]}</script>
+{{schema}}
+{{analytics}}
+</head>
+<body class="{{bodyClass}}">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<x-include name="icons"></x-include>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar__group">
+      <a href="{{site.wazeHref}}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-pin"/></svg><span><strong>{{site.street}}</strong>&nbsp;· {{site.district}}</span></a>
+      <span class="topbar__hours"><svg class="icon"><use href="#i-clock"/></svg>Seg a sex 8h–18h · Sáb 8h–12h</span>
+    </div>
+    <div class="topbar__group">
+      <a href="{{site.phoneHref}}"><svg class="icon"><use href="#i-phone"/></svg><strong>{{site.phoneDisplay}}</strong></a>
+      <a class="wa" href="{{site.whatsappHref}}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<header class="header" id="topo">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Clínica Baraldo — página inicial">
+      <svg class="brand__b" viewBox="0 0 390 410" aria-hidden="true"><use href="#i-b"/></svg>
+      <svg class="brand__word" viewBox="0 0 925 235" aria-hidden="true"><use href="#i-word"/></svg>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <div class="nav__item"><a class="nav__link" href="/" data-nav="inicio"><span>Início</span></a></div>
+      <div class="nav__item">
+        <button class="nav__link" aria-expanded="false" aria-controls="drop-sobre" data-nav="sobre"><span>Sobre</span><svg class="nav__caret"><use href="#i-caret"/></svg></button>
+        <div class="nav__drop" id="drop-sobre">
+          <a href="/nossa-historia/" data-nav="historia">Nossa história</a>
+          <a href="/corpo-clinico/" data-nav="corpo">Corpo clínico</a>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="/especialidades/" data-nav="especialidades"><span>Especialidades</span></a></div>
+      <div class="nav__item"><a class="nav__link" href="/exames-e-procedimentos/" data-nav="exames"><span>Exames</span></a></div>
+      <div class="nav__item"><a class="nav__link" href="/cirurgias/" data-nav="cirurgias"><span>Cirurgias</span></a></div>
+      <div class="nav__item">
+        <button class="nav__link" aria-expanded="false" aria-controls="drop-imuno" data-nav="imuno"><span>Imunoterapia</span><svg class="nav__caret"><use href="#i-caret"/></svg></button>
+        <div class="nav__drop" id="drop-imuno">
+          <a href="/imunoterapia/" data-nav="imunoterapia">Imunoterapia alérgeno-específica</a>
+          <a href="/imunoterapia/rinite-alergica/" data-nav="rinite">Rinite alérgica</a>
+          <a href="/imunoterapia/prick-test/" data-nav="prick">Prick Test</a>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="/convenios/" data-nav="convenios"><span>Convênios</span></a></div>
+      <div class="nav__item"><a class="nav__link" href="/contato/" data-nav="contato"><span>Contato</span></a></div>
+    </nav>
+    <div class="header__cta">
+      <a class="btn btn--whatsapp btn--sm" href="{{site.whatsappHref}}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Fale com a gente</a>
+      <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Abrir menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="mnav__head">
+    <a class="brand" href="/" aria-label="Clínica Baraldo — página inicial">
+      <svg class="brand__b" viewBox="0 0 390 410" aria-hidden="true"><use href="#i-b"/></svg>
+      <svg class="brand__word" viewBox="0 0 925 235" aria-hidden="true"><use href="#i-word"/></svg>
+    </a>
+    <button class="mnav__close" aria-label="Fechar menu"><svg class="icon"><use href="#i-close"/></svg></button>
+  </div>
+  <ul class="mnav__list">
+    <li><a href="/">Início</a></li>
+    <li><a href="/nossa-historia/">Nossa história</a></li>
+    <li><a href="/corpo-clinico/">Corpo clínico</a></li>
+    <li><a href="/especialidades/">Especialidades</a></li>
+    <li><a href="/exames-e-procedimentos/">Exames e procedimentos</a></li>
+    <li><a href="/cirurgias/">Cirurgias</a></li>
+    <li><a href="/imunoterapia/">Imunoterapia</a>
+      <div class="mnav__sub"><a href="/imunoterapia/rinite-alergica/">Rinite alérgica</a><a href="/imunoterapia/prick-test/">Prick Test</a></div></li>
+    <li><a href="/convenios/">Convênios</a></li>
+    <li><a href="/contato/">Contato</a></li>
+  </ul>
+  <div class="mnav__foot">
+    <a class="btn btn--whatsapp" href="{{site.whatsappHref}}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>WhatsApp {{site.whatsappDisplay}}</a>
+    <a class="btn btn--ghost-light" href="{{site.phoneHref}}"><svg class="icon"><use href="#i-phone"/></svg>Ligar {{site.phoneDisplay}}</a>
+    <p class="small">{{site.street}} · {{site.district}}<br>{{site.city}} · {{site.state}}</p>
+  </div>
+</div>
+
+<main id="conteudo">
+{{content}}
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="wrap">
+      <div class="footer__top">
+        <div>
+          <a class="brand" href="/" aria-label="Clínica Baraldo — página inicial">
+            <svg class="brand__b" viewBox="0 0 390 410" aria-hidden="true"><use href="#i-b"/></svg>
+            <svg class="brand__word" viewBox="0 0 925 235" aria-hidden="true"><use href="#i-word"/></svg>
+          </a>
+          <p class="footer__claim">Tradição que evolui.</p>
+        </div>
+        <div>
+          <h2>Visite-nos</h2>
+          <ul>
+            <li>{{site.street}}<br>{{site.district}} · {{site.city}} · {{site.state}}</li>
+            <li><a href="{{site.wazeHref}}" target="_blank" rel="noopener">Abrir no Waze</a> · <a href="{{site.mapsHref}}" target="_blank" rel="noopener">Google Maps</a></li>
+            <li>{{site.hoursWeek}}<br>{{site.hoursSat}}</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Fale com a gente</h2>
+          <ul>
+            <li><a href="{{site.phoneHref}}">Telefone {{site.phoneDisplay}}</a></li>
+            <li><a href="{{site.whatsappHref}}" target="_blank" rel="noopener">WhatsApp {{site.whatsappDisplay}}</a></li>
+            <li><a href="mailto:{{site.email}}">{{site.email}}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Navegue</h2>
+          <ul>
+            <li><a href="/nossa-historia/">Nossa história</a></li>
+            <li><a href="/corpo-clinico/">Corpo clínico</a></li>
+            <li><a href="/especialidades/">Especialidades</a></li>
+            <li><a href="/exames-e-procedimentos/">Exames e procedimentos</a></li>
+            <li><a href="/cirurgias/">Cirurgias</a></li>
+            <li><a href="/imunoterapia/">Imunoterapia</a></li>
+            <li><a href="/convenios/">Convênios</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__docs">
+          <span>Dr. Marcos Baraldo Gomes · CRM-SP 43.160 · RQE 59966</span>
+          <span>Dr. Matheus Baraldo · CRM-SP 158.608 · RQE 79837</span>
+          <span>Drª Fernanda Toledo A. Baraldo · CRM-SP 154.492 · RQE 70151</span>
+        </div>
+        <span>© <span data-year>2026</span> Clínica Baraldo · Otorrinolaringologia · São José do Rio Preto</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Contato rápido">
+  <a href="{{site.phoneHref}}"><svg class="icon"><use href="#i-phone"/></svg>Ligar</a>
+  <a href="{{site.wazeHref}}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-pin"/></svg>Como chegar</a>
+  <a class="wa" href="{{site.whatsappHref}}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>WhatsApp</a>
+</nav>
+
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>

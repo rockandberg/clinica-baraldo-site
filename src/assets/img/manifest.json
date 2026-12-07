@@ -1,0 +1,638 @@
+{
+ "fachada-hero": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0788_3840.jpg",
+  "preset": "arch",
+  "ratio": 1.6,
+  "sizes": [
+   {
+    "w": 2560,
+    "h": 1600,
+    "file": "fachada-hero-2560.webp"
+   },
+   {
+    "w": 1920,
+    "h": 1200,
+    "file": "fachada-hero-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 800,
+    "file": "fachada-hero-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 500,
+    "file": "fachada-hero-800.webp"
+   }
+  ]
+ },
+ "fachada-hero-m": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0793_3840.jpg",
+  "preset": "arch",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1080,
+    "h": 1350,
+    "file": "fachada-hero-m-1080.webp"
+   },
+   {
+    "w": 750,
+    "h": 938,
+    "file": "fachada-hero-m-750.webp"
+   }
+  ]
+ },
+ "fachada-esquina": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0788_3840.jpg",
+  "preset": "arch",
+  "ratio": 1.5,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "fachada-esquina-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "fachada-esquina-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "fachada-esquina-800.webp"
+   }
+  ]
+ },
+ "fachada-lateral": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0791_3840.jpg",
+  "preset": "arch",
+  "ratio": 1.5,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "fachada-lateral-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "fachada-lateral-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "fachada-lateral-800.webp"
+   }
+  ]
+ },
+ "fachada-letreiro": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0793_3840.jpg",
+  "preset": "arch",
+  "ratio": 1.5,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "fachada-letreiro-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "fachada-letreiro-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "fachada-letreiro-800.webp"
+   }
+  ]
+ },
+ "fachada-nomes": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_IPHONE_8027_3840.jpg",
+  "preset": "iphone",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "fachada-nomes-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "fachada-nomes-800.webp"
+   }
+  ]
+ },
+ "entrada-b": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0777_3840.jpg",
+  "preset": "interior",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "entrada-b-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "entrada-b-800.webp"
+   }
+  ]
+ },
+ "logo-parede": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0781_3840.jpg",
+  "preset": "interior",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "logo-parede-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "logo-parede-800.webp"
+   }
+  ]
+ },
+ "recepcao": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0801_3840.jpg",
+  "preset": "interior",
+  "ratio": 1.5,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "recepcao-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "recepcao-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "recepcao-800.webp"
+   }
+  ]
+ },
+ "espera-jardim": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0782_3840.jpg",
+  "preset": "interior",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "espera-jardim-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "espera-jardim-800.webp"
+   }
+  ]
+ },
+ "espera-jardim-w": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0782_3840.jpg",
+  "preset": "interior",
+  "ratio": 1.5,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "espera-jardim-w-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "espera-jardim-w-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "espera-jardim-w-800.webp"
+   }
+  ]
+ },
+ "luminarias": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0783_3840.jpg",
+  "preset": "interior",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "luminarias-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "luminarias-800.webp"
+   }
+  ]
+ },
+ "jardim": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0794_3840.jpg",
+  "preset": "arch",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "jardim-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "jardim-800.webp"
+   }
+  ]
+ },
+ "corredor": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_IPHONE_8001_3840.jpg",
+  "preset": "iphone",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "corredor-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "corredor-800.webp"
+   }
+  ]
+ },
+ "sala-exame": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0851_3840.jpg",
+  "preset": "interior",
+  "ratio": 1.5,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "sala-exame-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "sala-exame-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "sala-exame-800.webp"
+   }
+  ]
+ },
+ "sala-exame-v": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0851_3840.jpg",
+  "preset": "interior",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "sala-exame-v-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "sala-exame-v-800.webp"
+   }
+  ]
+ },
+ "consultorio-claro": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_IPHONE_7992_3840.jpg",
+  "preset": "iphone",
+  "ratio": 1.5,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "consultorio-claro-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "consultorio-claro-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "consultorio-claro-800.webp"
+   }
+  ]
+ },
+ "consultorio-claro-v": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_IPHONE_7993_3840.jpg",
+  "preset": "iphone",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "consultorio-claro-v-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "consultorio-claro-v-800.webp"
+   }
+  ]
+ },
+ "exame-nasal": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0872_3840.jpg",
+  "preset": "people",
+  "ratio": 0.7997,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1501,
+    "file": "exame-nasal-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "exame-nasal-800.webp"
+   }
+  ]
+ },
+ "exame-nasal-w": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0872_3840.jpg",
+  "preset": "people",
+  "ratio": 1.4998,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "exame-nasal-w-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "exame-nasal-w-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "exame-nasal-w-800.webp"
+   }
+  ]
+ },
+ "consulta": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0864_3840.jpg",
+  "preset": "people",
+  "ratio": 1.5,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "consulta-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "consulta-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "consulta-800.webp"
+   }
+  ]
+ },
+ "consulta-v": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0864_3840.jpg",
+  "preset": "people",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "consulta-v-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "consulta-v-800.webp"
+   }
+  ]
+ },
+ "marcos-consultorio": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0835_3840.jpg",
+  "preset": "people",
+  "ratio": 1.5,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "marcos-consultorio-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "marcos-consultorio-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "marcos-consultorio-800.webp"
+   }
+  ]
+ },
+ "matheus-mesa": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0850_3840.jpg",
+  "preset": "people",
+  "ratio": 1.5,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "matheus-mesa-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "matheus-mesa-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "matheus-mesa-800.webp"
+   }
+  ]
+ },
+ "matheus-sofa": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_CANON_0899_3840.jpg",
+  "preset": "people",
+  "ratio": 1.5,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1280,
+    "file": "matheus-sofa-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "file": "matheus-sofa-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 533,
+    "file": "matheus-sofa-800.webp"
+   }
+  ]
+ },
+ "matheus-jardim": {
+  "source": "fotos_site/03_fotos_novas/BARALDO_IPHONE_8086_3840.webp",
+  "preset": "iphone",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "matheus-jardim-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "matheus-jardim-800.webp"
+   }
+  ]
+ },
+ "familia": {
+  "source": "fotos_site/01_corpo_clinico/P2133957.jpg",
+  "preset": "portrait_lift",
+  "ratio": 1.3333,
+  "sizes": [
+   {
+    "w": 1920,
+    "h": 1440,
+    "file": "familia-1920.webp"
+   },
+   {
+    "w": 1280,
+    "h": 960,
+    "file": "familia-1280.webp"
+   },
+   {
+    "w": 800,
+    "h": 600,
+    "file": "familia-800.webp"
+   }
+  ]
+ },
+ "dr-marcos": {
+  "source": "fotos_site/01_corpo_clinico/P2133912.JPG",
+  "preset": "portrait_lift",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "dr-marcos-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "dr-marcos-800.webp"
+   }
+  ]
+ },
+ "dr-marcos-2": {
+  "source": "fotos_site/01_corpo_clinico/P2133868.JPG",
+  "preset": "portrait_lift",
+  "ratio": 0.7999,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "dr-marcos-2-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "dr-marcos-2-800.webp"
+   }
+  ]
+ },
+ "dr-matheus": {
+  "source": "fotos_site/01_corpo_clinico/P2144199.JPG",
+  "preset": "portrait_lift",
+  "ratio": 0.7999,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "dr-matheus-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "dr-matheus-800.webp"
+   }
+  ]
+ },
+ "dr-matheus-2": {
+  "source": "fotos_site/01_corpo_clinico/P2144241.JPG",
+  "preset": "portrait_lift",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "dr-matheus-2-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "dr-matheus-2-800.webp"
+   }
+  ]
+ },
+ "dra-fernanda": {
+  "source": "fotos_site/01_corpo_clinico/P2144305.JPG",
+  "preset": "portrait_lift",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "dra-fernanda-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "dra-fernanda-800.webp"
+   }
+  ]
+ },
+ "dra-fernanda-2": {
+  "source": "fotos_site/01_corpo_clinico/P2144334.JPG",
+  "preset": "portrait_lift",
+  "ratio": 0.8,
+  "sizes": [
+   {
+    "w": 1200,
+    "h": 1500,
+    "file": "dra-fernanda-2-1200.webp"
+   },
+   {
+    "w": 800,
+    "h": 1000,
+    "file": "dra-fernanda-2-800.webp"
+   }
+  ]
+ }
+}
