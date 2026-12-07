@@ -76,7 +76,7 @@ Enviar o conteúdo de `dist/` para a raiz da hospedagem (qualquer hospedagem est
 A prévia publicada fica numa subpasta (`/clinica-baraldo-site/`) e não deve ser indexada. Gere-a com:
 
 ```bash
-BASE=/clinica-baraldo-site OUT=dist-preview PREVIEW=1 node tools/build.mjs
+BASE=/clinica-baraldo-site PUBLIC_URL=https://rockandberg.github.io/clinica-baraldo-site OUT=dist-preview PREVIEW=1 node tools/build.mjs
 ```
 
-`BASE` prefixa os caminhos absolutos, e `PREVIEW` marca todas as páginas como `noindex, nofollow` e gera um `robots.txt` que bloqueia a indexação. O conteúdo de `dist-preview/` é publicado no branch `gh-pages`. O build de produção (`node tools/build.mjs`) não muda.
+`BASE` prefixa os caminhos absolutos, `PUBLIC_URL` faz o link compartilhado (WhatsApp, redes) mostrar a foto da fachada a partir do endereço da prévia, e `PREVIEW` marca todas as páginas como `noindex, nofollow` e gera um `robots.txt` que bloqueia a indexação. O conteúdo de `dist-preview/` é publicado no branch `gh-pages`. O build de produção (`node tools/build.mjs`) não muda.

@@ -50,3 +50,4 @@
 
 - Título do hero ("Tradição que evolui no cuidado do ouvido, nariz e garganta.") em Cormorant Garamond Light (300), mais fino que o peso 400 usado antes.
 - Botão "voltar ao topo": círculo chocolate no canto inferior direito que aparece depois de rolar uma tela e volta suavemente ao início. Com movimento reduzido ativado, a volta é imediata. No celular ele fica acima da barra de contato fixa. Ao ser usado, o foco do teclado vai para o logotipo.
+- Prévia do link no WhatsApp e nas redes: a imagem de compartilhamento (`og-clinica-baraldo.jpg`, 1200 × 630, fachada CANON_0788) agora usa o endereço onde a build está no ar (variável `PUBLIC_URL`). Também foram incluídos `og:image:secure_url`, `og:image:type`, `og:image:alt` e `twitter:image`. No domínio oficial, o padrão continua `https://www.clinicabaraldo.com.br`.
