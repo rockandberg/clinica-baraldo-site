@@ -93,7 +93,7 @@ for (const file of fs.readdirSync(path.join(src, 'pages')).filter((f) => f.endsW
   const canonical = site.url + meta.path;
   const navs = (meta.nav || '').split(' ').filter(Boolean);
   let out = layout
-    .replace('{{title}}', meta.title)
+    .replace(/\{\{title\}\}/g, meta.title)
     .replace(/\{\{description\}\}/g, meta.description)
     .replace(/\{\{canonical\}\}/g, canonical)
     .replace(/\{\{ogUrl\}\}/g, PUBLIC_URL + meta.path)
