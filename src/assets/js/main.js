@@ -10,6 +10,18 @@
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
+  /* Voltar ao topo */
+  const toTop = $('[data-totop]');
+  if (toTop) {
+    const showTop = () => toTop.classList.toggle('is-on', window.scrollY > Math.max(600, window.innerHeight));
+    showTop();
+    window.addEventListener('scroll', showTop, { passive: true });
+    toTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+      $('.brand')?.focus({ preventScroll: true });
+    });
+  }
+
   /* Submenus acessíveis (clique/teclado; hover via CSS) */
   $$('.nav__item > button.nav__link').forEach((btn) => {
     const item = btn.parentElement;

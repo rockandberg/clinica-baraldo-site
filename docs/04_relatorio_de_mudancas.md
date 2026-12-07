@@ -45,3 +45,8 @@
 - **Contato:** a mesma fachada aparece em faixa larga (21:9) logo abaixo do título, para quem precisa reconhecer o prédio ao chegar.
 - **Nossa história:** o bloco "Tradição que evolui" mostra a nova sede com essa foto.
 - Verificação: nenhuma rolagem horizontal de 320 a 1440 px nas três páginas, e capturas revisadas em 1440 × 900 e 375 × 812.
+
+## Ajustes (07/12/2026)
+
+- Título do hero ("Tradição que evolui no cuidado do ouvido, nariz e garganta.") em Cormorant Garamond Light (300), mais fino que o peso 400 usado antes.
+- Botão "voltar ao topo": círculo chocolate no canto inferior direito que aparece depois de rolar uma tela e volta suavemente ao início. Com movimento reduzido ativado, a volta é imediata. No celular ele fica acima da barra de contato fixa. Ao ser usado, o foco do teclado vai para o logotipo.
