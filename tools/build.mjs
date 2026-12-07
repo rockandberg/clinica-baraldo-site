@@ -19,7 +19,7 @@ const BASE = (process.env.BASE || '').replace(/\/$/, '');
 const PREVIEW = !!process.env.PREVIEW;
 const dist = path.join(root, process.env.OUT || 'dist');
 const withBase = (html) => !BASE ? html : html.replace(/\b(href|src|srcset|action)="([^"]*)"/g, (m, k, v) =>
-  `${k}="${v.split(/,\s*/).map((s) => s.replace(/^\/(?!\/)/, BASE + '/')).join(', ')}"`);
+  `${k}="${k === 'srcset' ? v.split(/,\s*/).map((s) => s.replace(/^\/(?!\/)/, BASE + '/')).join(', ') : v.replace(/^\/(?!\/)/, BASE + '/')}"`);
 const site = JSON.parse(fs.readFileSync(path.join(src, 'site.json'), 'utf8'));
 // PUBLIC_URL → endereço onde esta build fica no ar (og:url / og:image absolutos, usados pelo WhatsApp e redes sociais)
 const PUBLIC_URL = (process.env.PUBLIC_URL || site.url).replace(/\/$/, '');
@@ -97,7 +97,7 @@ for (const file of fs.readdirSync(path.join(src, 'pages')).filter((f) => f.endsW
     .replace(/\{\{description\}\}/g, meta.description)
     .replace(/\{\{canonical\}\}/g, canonical)
     .replace(/\{\{ogUrl\}\}/g, PUBLIC_URL + meta.path)
-    .replace(/\{\{ogImage\}\}/g, PUBLIC_URL + '/assets/img/og-clinica-baraldo.jpg')
+    .replace(/\{\{ogImage\}\}/g, PUBLIC_URL + '/assets/img/og-clinica-baraldo-2026.jpg')
     .replace('{{robots}}', meta.noindex || PREVIEW ? 'noindex, nofollow' : 'index, follow')
     .replace('{{bodyClass}}', meta.bodyClass || '')
     .replace('{{schema}}', meta.schema ? `<script type="application/ld+json">${JSON.stringify(meta.schema)}</script>` : '')

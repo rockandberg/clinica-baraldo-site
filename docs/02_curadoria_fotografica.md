@@ -23,7 +23,7 @@ O "leve aquecimento" (canal azul −2,5 % a −3,5 %) unifica as fotos de câmer
 ## Exportação
 
 - WebP (qualidade 78, método 6) em 2 a 4 larguras por imagem (800 → 2560 px), com `srcset`/`sizes` e `loading="lazy"` (exceto a imagem principal de cada página).
-- `og-clinica-baraldo.jpg` (1200 × 630) para compartilhamento.
+- `og-clinica-baraldo-2026.jpg` (1200 × 630) para compartilhamento.
 - Total: 82 arquivos, ~11 MB no repositório; a home carrega cerca de 29 arquivos de imagem, cada um na largura adequada à tela.
 
 ## Papel de cada imagem
@@ -54,7 +54,7 @@ O "leve aquecimento" (canal azul −2,5 % a −3,5 %) unifica as fotos de câmer
 
 **Reserva (tratadas, não usadas no layout atual):** fachada-hero-m (CANON_0793, 4:5, antigo hero), fachada-letreiro, fachada-nomes (placa com nomes e telefone), espera-jardim (4:5), consultorio-claro (3:2), matheus-jardim, dr-marcos-2, dr-matheus-2.
 
-A CANON_0788 (fachada inteira na esquina, céu aberto) também gera a imagem de compartilhamento `og-clinica-baraldo.jpg`.
+A CANON_0788 (fachada inteira na esquina, céu aberto) também gera a imagem de compartilhamento `og-clinica-baraldo-2026.jpg`.
 
 ## Observações
 

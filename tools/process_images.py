@@ -102,6 +102,6 @@ for name, src, ratio, focal, widths, preset in M:
 
 # Imagem Open Graph (1200x630, JPEG)
 og = grade(crop_to(ImageOps.exif_transpose(Image.open(n('BARALDO_CANON_0788_3840.jpg'))), 1200/630, (0.5, 0.5)), PRESETS['arch'])
-og.resize((1200, 630), Image.LANCZOS).save(os.path.join(OUT, 'og-clinica-baraldo.jpg'), 'JPEG', quality=82, optimize=True, progressive=True)
+og.resize((1200, 630), Image.LANCZOS).save(os.path.join(OUT, 'og-clinica-baraldo-2026.jpg'), 'JPEG', quality=82, optimize=True, progressive=False)  # baseline: o WhatsApp falha com JPEG progressivo
 json.dump(manifest, open(os.path.join(OUT, 'manifest.json'), 'w'), indent=1, ensure_ascii=False)
 print('done')
